@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Price Action Analyst"
+  short_description: "Free BTC/ETH market, derivatives, and order-flow trade plans"
+  default_prompt: "Use $crypto-price-action-analyst to analyze BTCUSDT on 1H and provide a conditional trade plan."
